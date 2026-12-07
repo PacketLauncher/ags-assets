@@ -6,6 +6,5 @@ The 1-bit fonts are compatible with any AGS version, where the 4-bit fonts are o
 
 - .WFN fonts are ready to be imported into your AGS game.
 - .PNG files are spreadsheet versions of the fonts that are ready for editing in any paint program of your choice. They should be then converted into WFN files using either my modified version for Rulaman's FontEditor, or my standalone PNG2WFN tool - more info of both options can be found here: https://www.adventuregamestudio.co.uk/forums/modules-plugins-tools/editor-plugin-wfn-fonteditor/msg636692558/#msg636692558.
-
 - .Aseprite files are layered version of the 4-bit variants, ready to be opened with Aseprite editor.
 
