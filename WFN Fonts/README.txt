@@ -1,6 +1,7 @@
 Here you will find both 1-bit and 4-bit WFN fonts for AGS.
 
-* I took the initiative and made 4-bit variants for the 1-bit fonts that come in each of the AGS game templates. You may find them in their corresponding folders. Please note that I did NOT create the actual glyphs in these specific game templates fonts, but only the 4-bit gradient highlight/shading to give you a head-start, so there's no need to credit me for them unless you really want to.
+* I took the initiative and made 4-bit variants for the 1-bit fonts that come in each of the AGS game templates. You may find them in their corresponding folders.
+Please note that I did NOT create the actual glyphs in these specific game templates fonts, but only the 4-bit gradient highlight/shading to give you a head-start, so there's no need to credit me for them unless you really want to.
 
 The 1-bit fonts are compatible with any AGS version, where the 4-bit fonts are only compatible with AGS 4.x and above.
 
